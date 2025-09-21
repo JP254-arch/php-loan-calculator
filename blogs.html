@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blogify - Blogs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="index.html" class="text-2xl font-bold text-blue-600">Blogify</a>
+      <nav class="space-x-6 hidden md:flex">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="blogs.html" class="hover:text-blue-600">Blogs</a>
+        <a href="about.html" class="hover:text-blue-600">About</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Blog Listing -->
+  <section class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">All Blog Posts</h3>
+    <div class="grid md:grid-cols-2 gap-10">
+      <!-- Blog Item -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-bold mb-2">The Future of Blogging</h4>
+        <p class="text-gray-600 mb-4">How AI is changing content creation in 2025.</p>
+        <a href="single-blog.html" class="text-blue-600 font-semibold hover:underline">Read More →</a>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-bold mb-2">Minimalist Living</h4>
+        <p class="text-gray-600 mb-4">Why less can truly be more.</p>
+        <a href="single-blog.html" class="text-blue-600 font-semibold hover:underline">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8 mt-10">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2025 Blogify. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
